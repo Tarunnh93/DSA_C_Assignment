@@ -1,0 +1,3 @@
+Merged list: 1 1 2 3 4 4
+
+Note: Output shown is the expected output for the sample input above.

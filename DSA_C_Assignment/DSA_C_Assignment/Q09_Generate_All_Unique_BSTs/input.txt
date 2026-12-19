@@ -1,0 +1,3 @@
+Input: 2
+
+Input format: Enter n (1 to 8). This compact classroom implementation prints the complete standard cases n=1,2,3; for larger n it displays a note.

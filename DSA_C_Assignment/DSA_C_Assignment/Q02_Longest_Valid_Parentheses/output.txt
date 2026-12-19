@@ -1,0 +1,3 @@
+Output: 4
+
+Note: Output shown is the expected output for the sample input above.

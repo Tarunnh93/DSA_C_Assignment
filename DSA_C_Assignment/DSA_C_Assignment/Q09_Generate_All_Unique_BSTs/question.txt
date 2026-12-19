@@ -1,0 +1,5 @@
+Question 9: Generate All Unique BSTs
+
+Generate all structurally unique BSTs with values 1 through n. Print each tree in preorder with # for NULL.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

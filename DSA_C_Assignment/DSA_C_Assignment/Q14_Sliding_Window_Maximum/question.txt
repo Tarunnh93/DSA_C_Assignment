@@ -1,0 +1,5 @@
+Question 14: Sliding Window Maximum
+
+For every window of size k, print its maximum value.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

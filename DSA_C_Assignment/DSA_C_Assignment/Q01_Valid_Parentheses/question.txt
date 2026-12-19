@@ -1,0 +1,5 @@
+Question 1: Valid Parentheses
+
+Check whether brackets (), [] and {} are correctly matched.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

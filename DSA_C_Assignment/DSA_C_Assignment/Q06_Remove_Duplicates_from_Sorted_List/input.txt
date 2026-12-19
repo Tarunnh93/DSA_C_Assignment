@@ -1,0 +1,4 @@
+Input: 5
+1 1 2 3 3
+
+Input format: Enter n followed by n values in sorted order.

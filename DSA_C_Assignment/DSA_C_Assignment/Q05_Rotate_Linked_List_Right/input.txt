@@ -1,0 +1,4 @@
+Input: 5 2
+1 2 3 4 5
+
+Input format: Enter n and k, followed by n node values.

@@ -1,0 +1,5 @@
+Question 4: Swap Adjacent Nodes
+
+Swap every two adjacent nodes by changing links, not node values.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

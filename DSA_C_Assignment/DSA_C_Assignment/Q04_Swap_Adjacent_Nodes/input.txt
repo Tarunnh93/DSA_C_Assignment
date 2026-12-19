@@ -1,0 +1,4 @@
+Input: 5
+1 2 3 4 5
+
+Input format: Enter number of nodes followed by the node values.

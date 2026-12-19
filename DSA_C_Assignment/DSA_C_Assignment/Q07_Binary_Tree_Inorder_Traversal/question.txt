@@ -1,0 +1,5 @@
+Question 7: Binary Tree Inorder Traversal
+
+Print a binary tree in inorder: left, root, right. Input uses preorder; -1 means NULL.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

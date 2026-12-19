@@ -1,0 +1,5 @@
+Question 5: Rotate Linked List Right
+
+Rotate a linked list to the right by k positions.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

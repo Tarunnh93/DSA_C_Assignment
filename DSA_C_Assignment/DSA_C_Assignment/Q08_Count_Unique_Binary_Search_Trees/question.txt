@@ -1,0 +1,5 @@
+Question 8: Count Unique Binary Search Trees
+
+Find the number of structurally unique BSTs containing values 1 through n.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

@@ -1,0 +1,4 @@
+Input: 4 4
+8 2 4 7
+
+Input format: Enter n and limit, followed by n array elements.

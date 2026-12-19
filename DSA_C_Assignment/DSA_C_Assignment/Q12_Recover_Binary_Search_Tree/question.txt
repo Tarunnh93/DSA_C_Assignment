@@ -1,0 +1,5 @@
+Question 12: Recover Binary Search Tree
+
+Two node values in a BST are swapped. Recover the BST by swapping those values. Enter the tree in preorder with -1 for NULL.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

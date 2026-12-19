@@ -1,0 +1,5 @@
+Question 15: Longest Subarray Within Limit
+
+Find the longest non-empty subarray where max value minus min value is at most limit.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.

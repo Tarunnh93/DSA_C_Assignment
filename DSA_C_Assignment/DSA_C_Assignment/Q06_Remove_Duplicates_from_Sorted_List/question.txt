@@ -1,0 +1,5 @@
+Question 6: Remove Duplicates from Sorted List
+
+Delete repeated values from a sorted linked list.
+
+Refer to the uploaded 'Data Structures programs.pdf' for the full original statement, examples and constraints.
